@@ -1,0 +1,7 @@
+todo
+todo.txt
+*.o
+*.out
+.idea/
+cmake-build-*/
+
